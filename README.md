@@ -64,7 +64,7 @@ Recalibrate after re-strapping trackers or changing avatars.
 - Accuracy depends on tracker placement (see above)
 
 ## Feedback
-I read every message. Bug reports: **0@Mthread.kz** - please include your trackers, where they are strapped, what happened, and `BONELAB\MelonLoader\Latest.log`.
+I read every message. Bug reports: **maxawer778@gmail.com** - please include your trackers, where they are strapped, what happened, and `BONELAB\MelonLoader\Latest.log`.
 
 ## License
 Copyright (c) 2026 MThread. All rights reserved. Personal use only - no re-uploads, redistribution or reuse of the code without permission. See [LICENSE](LICENSE).
@@ -111,7 +111,7 @@ Copyright (c) 2026 MThread. All rights reserved. Personal use only - no re-uploa
 **Где крепить трекеры:** точнее всего - сбоку на лодыжке / низу голени (ремень над косточкой). Как повёрнут трекер - не важно. Спереди на голени и на подъёме стопы тоже работает.
 
 ### Обратная связь
-Читаю каждое сообщение. Ошибки - на **0@Mthread.kz**: какие трекеры, где закреплены, что случилось, и файл `BONELAB\MelonLoader\Latest.log`.
+Читаю каждое сообщение. Ошибки - на **maxawer778@gmail.com**: какие трекеры, где закреплены, что случилось, и файл `BONELAB\MelonLoader\Latest.log`.
 
 ### Лицензия
 Copyright (c) 2026 MThread. Все права защищены. Только для личного использования - без перезаливов, распространения и использования кода без разрешения. См. [LICENSE](LICENSE).
